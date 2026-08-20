@@ -1,3 +1,7 @@
+## 0.4.1
+
+* Update the iOS iZettleSDK dependency from 4.25.1 to 4.61.0.
+
 ## 0.3.0
 
 * SDK update
